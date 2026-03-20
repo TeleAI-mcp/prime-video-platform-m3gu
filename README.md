@@ -1,2 +1,3 @@
-# prime-video-platform-m3gu
-Automated issue comment bot repository
+# Prime Video Platform M3Gu
+
+Automated issue comment bot repository.
